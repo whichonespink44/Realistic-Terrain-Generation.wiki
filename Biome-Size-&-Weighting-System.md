@@ -1,3 +1,7 @@
+# This page contains outdated information. It is no longer accurate as of RTG 0.5.0.
+
+----------
+
 [RTG 0.0.16](https://github.com/Team-RTG/Realistic-Terrain-Generation/releases/download/v0.0.16/RTG-1.7.10-0.0.16.jar) introduced a new biome weighting system, which includes the ability to choose the size of biomes.
 
 Because the new weighting system differs from the way most other mods handle biome size & weighting, this page was created to hopefully explain exactly how it works.
