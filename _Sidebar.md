@@ -7,3 +7,4 @@
  * Highlands
 * [Installation](#)
 * [Configuration](#)
+* [Development Snapshots](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Development-Snapshots)
