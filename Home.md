@@ -1,6 +1,8 @@
 # RTG 1.7.10 Wiki
 
-Welcome to the official wiki of the Realistic Terrain Generation mod for 1.7.10!
+![](http://i.imgur.com/fntMwQe.png)
+
+![](http://i.imgur.com/FcLR7Mq.gif)
 
 ## Overview
 
