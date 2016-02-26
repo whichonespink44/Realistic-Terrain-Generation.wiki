@@ -1,4 +1,4 @@
-* [Home](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki)
+* **[Home](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki)**
 * [Overview](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Overview)
 * [Biomes](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Biomes)
  * Vanilla
