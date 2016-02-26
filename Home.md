@@ -1,5 +1,9 @@
 # RTG 1.7.10 Wiki
 
+Welcome to the official wiki of the Realistic Terrain Generation mod for 1.7.10!
+
+## Overview
+
 Realistic Terrain Generation (RTG) is a mod that adds a new world type which generates realistic terrain. It doesn’t add new blocks. It doesn’t add new mobs. It doesn’t even add new biomes. It simply generates more realistic-looking terrain for existing Overworld biomes (including those added by other mods).
 
 ## Credits
