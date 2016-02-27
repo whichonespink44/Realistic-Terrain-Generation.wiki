@@ -16,4 +16,5 @@
 * **[FAQ](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/FAQ)**
 * **[Mod Pack Policy](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Mod-Pack-Policy)**
 * **[Changelog](https://github.com/Team-RTG/Realistic-Terrain-Generation/releases)**
+* **[License](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/License)**
 * **[Development Snapshots](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Development-Snapshots)**
