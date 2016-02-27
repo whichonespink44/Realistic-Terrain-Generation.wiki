@@ -1,6 +1,8 @@
 * **[Home](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki)**
 * **[Overview](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Overview)**
 * **[Downloads](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Downloads)**
+* **[Screenshots](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Screenshots)**
+* **[Videos](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Videos)**
 * **[Biome Support](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Biome-Support)**
 * **[Mod Compatibility](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Mod-Compatibility)**
 * **[Known Issues](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Known-Issues)**
