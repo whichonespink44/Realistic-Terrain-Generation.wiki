@@ -14,5 +14,6 @@
  * [Climate Control configuration](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Climate-Control-configuration)
  * [BiomeTweaker configuration](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/BiomeTweaker-configuration)
 * **[FAQ](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/FAQ)**
+* **[Mod Pack Policy](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Mod-Pack-Policy)**
 * **[Changelog](https://github.com/Team-RTG/Realistic-Terrain-Generation/releases)**
 * **[Development Snapshots](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Development-Snapshots)**
