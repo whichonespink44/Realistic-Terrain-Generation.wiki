@@ -6,6 +6,7 @@
  * Biomes O' Plenty
  * Enhanced Biomes
  * Highlands
+* **[Mod Compatibility](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Mod-Compatibility)**
 * **[Installation](#)**
 * **[Configuration](#)**
 * **[Development Snapshots](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Development-Snapshots)**
