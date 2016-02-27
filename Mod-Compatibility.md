@@ -1,0 +1,9 @@
+RTG is compatible with most mods, including (but not limited to):
+
+Applied Energistics 2, AgriCraft, Ancient Trees, Animals+, Ars Magica 2, Alternate Terrain Generation (ATG), Battle Towers, Better Villages, Biomes O' Plenty, BiomeTweaker, Blood Magic, Botania, BuildCraft, **Butterfly Mania**, Chocolate Quest, Climate Control, Deadly World, Deep Resonance, Dense Ores, DoggyStyle, Doomlike Dungeons, Draconic Evolution, Ender Zoo, Enhanced Biomes, EnviroMine, Et Futurum, Ex Nihilo, ExtraBiomesXL, Forestry, Fossils and Archeology, **Galacticraft**, Gany's Mods, GrowthCraft, Highlands, Just a Few Fish, Lycanite's Mobs, Magnanimous Tools, Magneticraft, Mariculture, Metallurgy, Millenaire, Minechem, MineFactory Reloaded, **Mo' Creatures**, Mutant Creatures, Natura, Nevermine, Oceancraft, OreSpawn, Pam's HarvestCraft, Plant Mega Pack, Primitive Mobs, Project Red, RailCraft, ReactorCraft, Recurrent Complex, Reika's Mods, RFTools, Roguelike Dungeons, Ruins, Streams, **Thaumcraft**, Thermal Expansion, **Tinkers' Construct**, Twilight Forest, Underground Biomes Constructs, Wild Caves, Witchery, WTF's Mods, and many more!
+
+Unfortunately, however, RTG is **NOT** compatible with the following mods:
+
+* Wildycraft - [crashes on startup](https://github.com/Team-RTG/Realistic-Terrain-Generation/issues/291#issuecomment-159646377)
+* TerraFirmaCraft - [deviates too far from standard biome generation](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2524489-realistic-terrain-generation-rtg-realistic-biomes?page=22#c437)
+* Mowzie's Mobs - [incompatible with LLibrary's structure API](https://github.com/Team-RTG/Realistic-Terrain-Generation/issues/442)
