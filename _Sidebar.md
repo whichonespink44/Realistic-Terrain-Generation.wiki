@@ -8,5 +8,8 @@
  * Highlands
 * **[Mod Compatibility](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Mod-Compatibility)**
 * **[Installation](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Installation)**
-* **[Configuration](#)**
+* **[Configuration](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Configuration)**
+ * [RTG configuration](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/RTG-configuration)
+ * [Climate Control configuration](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Climate-Control-configuration)
+ * [BiomeTweaker configuration](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/BiomeTweaker-configuration)
 * **[Development Snapshots](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Development-Snapshots)**
