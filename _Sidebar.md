@@ -1,11 +1,7 @@
 * **[Home](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki)**
 * **[Overview](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Overview)**
 * **[Downloads](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Downloads)**
-* **[Biomes](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Biomes)**
- * Vanilla
- * Biomes O' Plenty
- * Enhanced Biomes
- * Highlands
+* **[Biome Support](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Biome-Support)**
 * **[Mod Compatibility](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Mod-Compatibility)**
 * **[Known Issues](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Known-Issues)**
 * **[Installation](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Installation)**
