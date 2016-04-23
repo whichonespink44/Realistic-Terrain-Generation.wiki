@@ -13,3 +13,4 @@
 * **[Changelog](https://github.com/Team-RTG/Realistic-Terrain-Generation/releases)**
 * **[License](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/License)**
 * **[Development Builds](http://travis.teamrtg.org/)**
+* **[Code Documentation](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Code-Documentation)**
