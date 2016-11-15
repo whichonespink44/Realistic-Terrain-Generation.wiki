@@ -521,7 +521,11 @@ ravines {
 
 ```
 
-Lastly, exit the 'RTG.cfg' file and open the 'biomes' folder in the same directory. Open the 'biomesoplenty.cfg' file and scroll down till you find the 'mountain peaks' and 'mountain foothills' options. Each one will contain list of options, under 'mountain peaks' find the section below and make it identical.
+Lastly, exit the 'RTG.cfg' file and open the 'biomes' folder in the same directory. 
+
+Open the 'biomesoplenty.cfg' file and scroll down till you find the 'mountain peaks' and 'mountain foothills' sections.
+ 
+Each one will contain a list of options, under 'mountain peaks' find the section below and make it identical.
 
 ```
 
@@ -562,3 +566,36 @@ Now do the same for the 'mountain foothills' section.
             S:"RTG Surface: Top Block Meta"=0
 
 ```
+
+Exit the file and in the same directory find the 'vanilla.cfg' file; open this and find the 'desertm' section, make the appropriate changes as shown below.
+
+```
+
+#  [default: false]
+            B:"Allow Volcanoes"=true
+
+```
+
+```
+
+# 1/x chance that a volcano will generate if this biome has volcanoes enabled.
+            # 1 = Always generate if possible; 2 = 50% chance; 4 = 25% chance
+            # Set to -1 to use global setting. Set to 0 to disable volcanoes for this biome.
+            #  [range: -1 ~ 2147483647, default: -1]
+            I:"Volcano Chance"=75
+
+```
+
+Now find the section below and make the necessary changes.
+
+```
+
+# 1/x chance that a volcano will generate if this biome has volcanoes enabled.
+            # 1 = Always generate if possible; 2 = 50% chance; 4 = 25% chance
+            # Set to -1 to use global setting. Set to 0 to disable volcanoes for this biome.
+            #  [range: -1 ~ 2147483647, default: 96]
+            I:"Volcano Chance"=75
+        }
+
+```
+
