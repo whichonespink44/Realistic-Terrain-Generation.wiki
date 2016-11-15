@@ -587,7 +587,7 @@ Exit the file and in the same directory and find the 'vanilla.cfg' file; open th
 
 ```
 
-Now find the section below and make the necessary changes.
+Now find the 'jungle' section below and make the necessary changes.
 
 ```
 
