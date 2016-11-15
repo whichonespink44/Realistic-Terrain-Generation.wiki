@@ -8,6 +8,8 @@
 
 [Part 1 - Biome Configuration](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Biome-Configuration)
 
+[Part 2 - General Config Changes](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Part-2---General-Config-Changes)
+
 ### Details:
 Minecraft Version: 1.10.2  
 
