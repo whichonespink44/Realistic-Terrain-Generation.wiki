@@ -4,4 +4,18 @@ The following tutorial will create an East-Mediterranean themed adventure map un
 
 Below is a gallery of the many features and changes made to create this experience.
 
-![](http://imgur.com/a/c0HYU)
+![](http://i.imgur.com/56n4IdV.jpg)
+
+![](http://i.imgur.com/oH18T7y.jpg)
+
+![](http://i.imgur.com/NpqANvs.jpg)
+
+![](http://i.imgur.com/2UGjiBG.jpg)
+
+![](http://i.imgur.com/HctjdGU.jpg)
+
+![](http://i.imgur.com/WaeF1ea.jpg)
+
+![](http://i.imgur.com/6NREw1O.jpg)
+
+![](http://i.imgur.com/WLJTxzX.jpg)
