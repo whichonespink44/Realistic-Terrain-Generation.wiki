@@ -12,6 +12,8 @@
 
 [Gameplay Enhancements](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Gameplay-Enhancements)
 
+[Exposition](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Exposition)
+
 ### Details:
 Minecraft Version: 1.10.2  
 
