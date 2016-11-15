@@ -385,7 +385,7 @@ Now repeat the previous process, but name the file 'mountain_peaks.json' and pas
 
 ```
 
-Lastly, locate the RTG folder in the config folder; open this and then open the 'RTG.cfg' file. 
+Locate the RTG folder in the config folder; open this and then open the 'RTG.cfg' file. 
 
 Run through the file and make sure all the information is identical to the ones below like before.
 
@@ -518,5 +518,47 @@ ravines {
     #  [default: true]
     B:"UBC Mode (Stone)"=true
 }
+
+```
+
+Lastly, exit the 'RTG.cfg' file and open the 'biomes' folder in the same directory. Open the 'biomesoplenty.cfg' file and scroll down till you find the 'mountain peaks' and 'mountain foothills' options. Each one will contain list of options, under 'mountain peaks' find the section below and make it identical.
+
+```
+
+ #  [default: true]
+            B:"RTG Decoration: Logs"=true
+
+            #  [default: ]
+            S:"RTG Surface: Filler Block"=
+
+            #  [default: ]
+            S:"RTG Surface: Filler Block Meta"=
+
+            #  [default: ]
+            S:"RTG Surface: Top Block"=minecraft:sand
+
+            #  [default: ]
+            S:"RTG Surface: Top Block Meta"=0
+
+```
+
+Now do the same for the 'mountain foothills' section.
+
+```
+
+#  [default: true]
+            B:"RTG Decoration: Logs"=true
+
+            #  [default: ]
+            S:"RTG Surface: Filler Block"=
+
+            #  [default: ]
+            S:"RTG Surface: Filler Block Meta"=
+
+            #  [default: ]
+            S:"RTG Surface: Top Block"=minecraft:sand
+
+            #  [default: ]
+            S:"RTG Surface: Top Block Meta"=0
 
 ```
