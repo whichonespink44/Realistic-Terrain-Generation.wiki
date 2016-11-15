@@ -567,7 +567,8 @@ Now do the same for the 'mountain foothills' section.
 
 ```
 
-Exit the file and in the same directory find the 'vanilla.cfg' file; open this and find the 'desertm' section, make the appropriate changes as shown below.
+
+Exit the file and in the same directory and find the 'vanilla.cfg' file; open this and find the 'desertm' section, make the appropriate changes as shown below.
 
 ```
 
