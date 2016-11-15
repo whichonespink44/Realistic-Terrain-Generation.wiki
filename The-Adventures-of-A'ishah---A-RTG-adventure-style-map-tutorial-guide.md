@@ -10,6 +10,8 @@
 
 [Part 2 - General Config Changes](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Part-2---General-Config-Changes)
 
+[Gameplay Enhancements](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Gameplay-Enhancements)
+
 ### Details:
 Minecraft Version: 1.10.2  
 
