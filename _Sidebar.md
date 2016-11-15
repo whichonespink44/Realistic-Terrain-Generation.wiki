@@ -14,4 +14,4 @@
 * **[License](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/License)**
 * **[Development Builds](http://travis.teamrtg.org/)**
 * **[Code Documentation](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Code-Documentation)**
-* **[The Adventures of A'ishah A RTG adventure style map tutorial guide](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/The-Adventures-of-A'ishah---A-RTG-adventure-style-map-tutorial-guide)**
+* **[The Adventures of A'ishah - A RTG adventure style map tutorial guide](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/The-Adventures-of-A'ishah---A-RTG-adventure-style-map-tutorial-guide)**
