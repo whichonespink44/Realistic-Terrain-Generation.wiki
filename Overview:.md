@@ -1,6 +1,6 @@
 # The Adventures of A'ishah - Overview
 
-The following tutorial will create an East-Mediterranean themed adventure map unlike another other, because unlike most maps, this one is randomly generated, so each time it'll be different. The current tutorial is in its alpha stages, so expect there to be imperfections arising every so often, but overall you should receive a smooth experience. In the future there will be furtehr releases, but there is not ETA for when they'll be done. An important thing to note is that while this tutorial is aimed at creating a East-Mediterranean themed landscape, it will still generate all the primary climate zones types in an improved manner.
+The following tutorial will create an East-Mediterranean themed adventure map unlike another other, because unlike most maps, this one is randomly generated, so each time it'll be different. The current tutorial is in its alpha stages, so expect there to be imperfections arising every so often, but overall you should receive a smooth experience. In the future there will be further releases, but there is not ETA for when they'll be done. An important thing to note is that while this tutorial is aimed at creating a East-Mediterranean themed landscape, it will still generate all the primary climate zones types in an improved manner.
 
 Below is a gallery of the many features and changes made to create this experience.
 
