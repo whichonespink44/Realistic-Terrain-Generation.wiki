@@ -19,3 +19,11 @@ Below is a gallery of the many features and changes made to create this experien
 ![](http://i.imgur.com/6NREw1O.jpg)
 
 ![](http://i.imgur.com/WLJTxzX.jpg)
+
+![](http://i.imgur.com/1ELc4UH.jpg)
+
+![](http://i.imgur.com/mLw5jyD.jpg)
+
+![](http://i.imgur.com/qwsBTxQ.jpg)
+
+![](http://i.imgur.com/uiv895g.jpg)
