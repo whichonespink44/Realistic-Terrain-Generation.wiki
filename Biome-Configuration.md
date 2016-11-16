@@ -604,6 +604,22 @@ Once all of the above changes have been made, as well as the ones featured in 'P
 
 Once the game is at the main menu, exit and go back to the 'GeographiCraft' folder in the 'Configs' folder. Open the 'geographicraft.cfg' file and you should see a list of external biomes, change the values to the ones shown below.
 
+Note that the external biomes ID's might be different to the ones below (the list will set them all to -1, which disables them). To allocate the correct biome ID's, go to the 'fml-client-latest' file in the 'logs' folder and use the 'find' option in Notepad++ (binoculars icon) to search for 'RTG'. Working from the top click next until you see a list like the one below. This list will display each biomes ID.
+
+```
+
+[09:59:33] [Client thread/INFO] [FML/RTG]: [RTG-INFO] Found biome (0) Ocean from net.minecraft.world.biome.BiomeOcean with a Beach beach.
+[09:59:33] [Client thread/INFO] [FML/RTG]: [RTG-INFO] Found biome (1) Plains from net.minecraft.world.biome.BiomePlains with a Beach beach.
+[09:59:33] [Client thread/INFO] [FML/RTG]: [RTG-INFO] Found biome (2) Desert from net.minecraft.world.biome.BiomeDesert with a Beach beach.
+[09:59:33] [Client thread/INFO] [FML/RTG]: [RTG-INFO] Found biome (3) Extreme Hills from net.minecraft.world.biome.BiomeHills with a Stone Beach beach.
+[09:59:33] [Client thread/INFO] [FML/RTG]: [RTG-INFO] Found biome (4) Forest from net.minecraft.world.biome.BiomeForest with a Beach beach.
+[09:59:33] [Client thread/INFO] [FML/RTG]: [RTG-INFO] Found biome (5) Taiga from net.minecraft.world.biome.BiomeTaiga with a Stone Beach beach.
+[09:59:33] [Client thread/INFO] [FML/RTG]: [RTG-INFO] Found biome (6) Swampland from net.minecraft.world.biome.BiomeSwamp with a Beach beach.
+
+```
+
+(Ensure that the config values are identical to the ones below)
+
 ```
 
 externalbiomeclimates {
