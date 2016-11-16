@@ -11,7 +11,6 @@ Firstly, scroll down and located the 'external biomes' section, then copy/paste 
 ```
 # Comma-delimited list of externalBiome Names. No quotes or line returnsYou will have to reload Minecraft after changing this.Names not in the list aren't removed from the configs but they have no effect
 S:externalBiomeNames=Desert M,Mesa Plateau M
-
 ```
 
 Next check that the appropriate settings are identical to the ones below.
