@@ -623,42 +623,18 @@ Note that the external biomes ID's might be different to the ones below (the lis
 ```
 
 externalbiomeclimates {
-    S:"Autumn Blue Ridge Forest climate"=Warm
-    S:"Autumn Blue Ridge Hills climate"=Warm
-    S:"Autumn Blue Ridge Mountains climate"=Warm
-    S:"Blue Ridge Beach climate"=Warm
-    S:"Blue Ridge Forest climate"=Warm
-    S:"Blue Ridge Hills climate"=Warm
-    S:"Blue Ridge Mountains climate"=Warm
-    S:"Blue Ridge River climate"=Warm
     S:"Desert M climate"=Hot
     S:"Mesa Plateau M climate"=Hot
 }
 
 
 externalbiomeids {
-    I:"Autumn Blue Ridge Forest ID"=43
-    I:"Autumn Blue Ridge Hills ID"=44
-    I:"Autumn Blue Ridge Mountains ID"=45
-    I:"Blue Ridge Beach ID"=46
-    I:"Blue Ridge Forest ID"=40
-    I:"Blue Ridge Hills ID"=41
-    I:"Blue Ridge Mountains ID"=42
-    I:"Blue Ridge River ID"=47
     I:"Desert M ID"=130
     I:"Mesa Plateau M ID"=167
 }
 
 
 externalbiomeincidences {
-    I:"Autumn Blue Ridge Forest Incidence"=10
-    I:"Autumn Blue Ridge Hills Incidence"=10
-    I:"Autumn Blue Ridge Mountains Incidence"=10
-    I:"Blue Ridge Beach Incidence"=0
-    I:"Blue Ridge Forest Incidence"=10
-    I:"Blue Ridge Hills Incidence"=10
-    I:"Blue Ridge Mountains Incidence"=10
-    I:"Blue Ridge River Incidence"=10
     I:"Desert M Incidence"=10
     I:"Mesa Plateau M Incidence"=10
 }
