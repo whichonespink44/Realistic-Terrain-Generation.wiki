@@ -78,3 +78,52 @@ Although at this point you could progress to the next part, I suggest, since its
 
 ![](http://i.imgur.com/A06YgDP.jpg)
 
+At this point we are ready to export the structure. 
+
+If not already selected, re-select the whole structure and enter the command /#replace reccomplex:generic_space 0 air; this will replace all the air blocks in the structure with negative space blocks that will be ignored in generation, thereby allowing other blocks to replace them. This is useful to better immerse the structure into the terrain. 
+
+![](http://i.imgur.com/3oFDmkO.jpg)
+
+![](http://i.imgur.com/h2x0Hbs.jpg)
+
+Now, while still selecting the structure, enter the /#export command. This will bring up a gui as shown below.
+
+![](http://i.imgur.com/CTJ14ay.png)
+
+Firstly, name your structure and set it to 'ACTIVE'; then next tot eh 'Generation' title click 'Edit'. This will bring you to a new screen, click 'Edit' on the line which says 'Natural'. This will again bring you to a new interface. The tab labeled 'Common' determines the structures general frequency, currently is it set to spawn approximately every 100 chunks, for this kind of structure this is an appropriate frequency, so don't chnage it, also do not modify the 'weight' or alter the 'Generation ID'.  
+
+![](http://i.imgur.com/hq8wFlE.png)
+
+![](http://i.imgur.com/cSyxvYQ.png)
+
+![](http://i.imgur.com/6tk8QEA.png)
+
+Now, click on the 'Placer' tab; this will bring you to a new interface, here you need to click on the tab saying 'Customise:Surface'. This will highlight the section below, enabling you to click the 'Edit' tab on the line labelled 'Limit'. This will bring up a new interface that will allow you to modify how the structure is positioned when it spawns.
+
+![](http://i.imgur.com/jJOQy5w.png)
+
+![](http://i.imgur.com/6Rz9qjI.png)
+
+Our structure has its base ground level 5 blocks above the level for which it was selected, to compensate for this we need to raise the structure up 5 blocks when it spawns. To do this click the arrow on the top right until the 'Move' option appears; click this and a new interface will come up. Here you need to set the 'Distance' to -5 which will bring the structure down 5 blocks when it spawns, this offsetting the 5 block distance between the base of the selection and the ground level of the structure.
+
+![](http://i.imgur.com/FXsPJqf.png)
+
+![](http://i.imgur.com/zK6QRYU.png)
+
+Once clicking 'Back' the list will have the top line say 'Move -5'. Click the 'Later' tab to the right of the title to move the line down will it is below the 'Average Surface' line. The logic of this interface is that the 'marker' that determines the spawning position of the structure will move the the world height (Y255), then will find the first surface layer directly downwards, then will move a further 5 blocks down. After this it will either spawn 1 block lower or on the same level due to the 'Mark -1' option.
+
+![](http://i.imgur.com/vSN3Dvg.png)
+
+Next, click 'Back' till you get to the main menu; then click on the 'Biomes' tab. This will bring you to a new interface, click on the 'Customise: Overworld' tab, this will highlight the lines below. On the far right of each line is a ' - ' tab which is red, click this to remove each line till there are none left.
+
+![](http://i.imgur.com/w9M0WVL.png)
+
+![](http://i.imgur.com/tzZdONv.png)
+
+Click the ' + ' tab, this will bring up a new interface. In the box labelled 'Biomes' type 'savanna' and set the 'Weight' to something around 1.5. This will both increase the structures frequency slightly and set it to only spawn in the savanna biome.
+
+![](http://i.imgur.com/oYO66CZ.png)
+
+![](http://i.imgur.com/RDw6gHJ.png)
+
+Once you have done the above you can click 'Back will you get tot eh first menu, here down the bottom will be a 'Save' option, click this and the structure will be set to generate in your world, well done!
