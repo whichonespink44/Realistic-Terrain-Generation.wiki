@@ -69,3 +69,11 @@ The final touch-up needed is to replace all the spruce logs with acacia logs. To
 ![](http://i.imgur.com/3oFDmkO.jpg)
 
 ![](http://i.imgur.com/p6FAN0g.jpg)
+
+Although at this point you could progress to the next part, I suggest, since its a village, you add villagers. To do this get a villager spawn egg and some reccomplex barrier blocks. Create a 1x1 square that is 2 blocks high and place the villager in the middle, the barrier blocks will disappear when the structure spawns and are useful to keep the villagers in place to where you want them to be. This same methodology can be applied to any entity that you want in your builds.
+
+![](http://i.imgur.com/DRe410K.jpg)
+
+![](http://i.imgur.com/cPSaNIv.jpg)
+
+![](http://i.imgur.com/A06YgDP.jpg)
