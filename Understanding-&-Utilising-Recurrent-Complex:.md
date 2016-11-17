@@ -126,4 +126,6 @@ Click the ' + ' tab, this will bring up a new interface. In the box labelled 'Bi
 
 ![](http://i.imgur.com/RDw6gHJ.png)
 
-Once you have done the above you can click 'Back will you get tot eh first menu, here down the bottom will be a 'Save' option, click this and the structure will be set to generate in your world, well done!
+Once you have done the above you can click 'Back' until you get to the first menu that was opened when we entered the /#export command. 
+
+Down the bottom will be a 'Save' option, click this and the structure will be set to generate in your world, well done!
