@@ -29,3 +29,8 @@ Next, using the floating block selector tool Ctrl-right-click the air above the 
 Press 't' on the keyboard and run the command /#fill minecraft:air; this will replace all the blocks in the selected area with air.
 
 ![](http://i.imgur.com/D9ntsKW.jpg)
+
+To keep the immersion I suggest you remove all the spruce trees in the village, this can be done fairly quickly with the help of a tinkers construct lumber axe and a extrautilities2 sickle.
+
+![](http://i.imgur.com/HD77Nis.jpg)
+
