@@ -34,3 +34,24 @@ To keep the immersion I suggest you remove all the spruce trees in the village, 
 
 ![](http://i.imgur.com/HD77Nis.jpg)
 
+To create an even more realistic effect I have removed all the oak and fir trees, and imported some of the my custom savanna trees.
+
+image
+
+To do this, enter the command /#import SavannaTreeV1, it will then ask you to either 'confirm' or 'cancel'; enter /#confirm and the tree will appear like seen below. Use either a destruction builders wand or some other tool to remove all the negative space blocks so that only the tree is left.
+
+![](http://i.imgur.com/yHmR7E8.jpg)
+
+![](http://i.imgur.com/B2NOkDw.jpg)
+
+![](http://i.imgur.com/Km8VxoS.jpg)
+
+Now select the tree by the same method used to select the area before and enter the command /#copy. This will temporarily save the structure and will allow you to paste it anywhere in the world.
+
+Below is an example of me importing my structure through the commands /#paste & /#confirm. Note that any blocks inside the area where the structure will be placed will be removed, so be careful.
+
+![](http://i.imgur.com/SkWvfma.jpg)
+
+![](http://i.imgur.com/wdTaiBc.jpg)
+
+![](http://i.imgur.com/TiDRVAl.jpg)
