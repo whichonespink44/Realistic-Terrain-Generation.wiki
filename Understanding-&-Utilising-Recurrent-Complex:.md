@@ -55,3 +55,7 @@ Below is an example of me importing my structure through the commands /#paste & 
 ![](http://i.imgur.com/wdTaiBc.jpg)
 
 ![](http://i.imgur.com/TiDRVAl.jpg)
+
+As you may have noticed, I've also prettied up the place a bit, using bone meal to add more grass and acacia leaves as bushes.
+
+![](http://i.imgur.com/gXFO2H1.jpg)
