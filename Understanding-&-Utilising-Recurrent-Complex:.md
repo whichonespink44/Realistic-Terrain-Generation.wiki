@@ -59,3 +59,13 @@ Below is an example of me importing my structure through the commands /#paste & 
 As you may have noticed, I've also prettied up the place a bit, using bone meal to add more grass and acacia leaves as bushes.
 
 ![](http://i.imgur.com/gXFO2H1.jpg)
+
+The final touch-up needed is to replace all the spruce logs with acacia logs. To do this select one corner at the bottom and one corner at the top like before; make sure to get the whole structure in. Then enter the command /#replace minecraft:log2 0 log & property[variant]=spruce.
+
+![](http://i.imgur.com/9iYJvPl.jpg)
+
+![](http://i.imgur.com/URrMIzV.jpg)
+
+![](http://i.imgur.com/3oFDmkO.jpg)
+
+![](http://i.imgur.com/p6FAN0g.jpg)
