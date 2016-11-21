@@ -102,3 +102,25 @@
     }
 }
 ```
+
+```
+
+"dead_tree": {
+            "stage": "TREE",
+            "type": "big_tree",
+            "amountPerChunk": 0.2,
+            "minHeight": 5,
+            "maxHeight": 12,
+            "leavesState": {
+                "block": "minecraft:air"
+            },
+            "logState": {
+                "block": "biomesoplenty:log_4",
+                "properties": {
+                    "variant": "dead"
+                }
+            },
+            "placeOn": "~field_151595_p"
+        },
+
+```
