@@ -3,8 +3,6 @@
 Inside the instances named folder will be a folder named 'structures', open this and open the 'active' folder inside. Next place all the files int he link below in the folder.
 
 
-[structure files](https://www.mediafire.com/folder/wgkxh3bkgd88h/active)
-
 Now exit the folder, enter the 'config' folder and open the 'WTFOverworldGenConfig' file. scroll down and make sure the information below is identical.
 
 ```
