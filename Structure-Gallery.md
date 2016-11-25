@@ -11,3 +11,9 @@ While wandering out in the desert you might come across the famous 'Shor Bazaar'
 The Al-Hadabah Outpost, known for its exotic merchandise, is home to many; including mountain bandits who use it as a pit-stop before continuing the journey across the desert.   
 
 ![](http://i.imgur.com/WCfSn9H.jpg)
+
+### _Spanish Caravela 'San Pablo'_
+
+Departing from ports across the Mediterranean and the South Americans vessels like the 'San Pablo' sail to new lands bringing with new the exotic foods and spices. 
+
+![](http://i.imgur.com/JYRGt0H.jpg)
