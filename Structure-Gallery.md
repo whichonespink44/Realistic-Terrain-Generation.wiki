@@ -12,8 +12,14 @@ The Al-Hadabah Outpost, known for its exotic merchandise, is home to many; inclu
 
 ![](http://i.imgur.com/WCfSn9H.jpg)
 
+### _The Temple of Utu_
+
+Shamash, also known as 'Utu', was known to the Babylonian's as the god of the sun, the arbiter of justice and patron of travelers. Many once traveled to this temple, but as time has gone on it has been abandoned; defiled by those who have sought the many treasures that once adorned it.   
+
+![](http://i.imgur.com/VaJBHVe.jpg)
+
 ### _Spanish Caravela 'San Pablo'_
 
-Departing from ports across the Mediterranean and the South Americans vessels like the 'San Pablo' sail to new lands bringing with new the exotic foods and spices. 
+Departing from ports across the Mediterranean and the South Americans vessels like the 'San Pablo' sail to new lands bringing with them new the exotic foods and spices. 
 
 ![](http://i.imgur.com/JYRGt0H.jpg)
