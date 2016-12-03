@@ -23,3 +23,9 @@ Shamash, also known as 'Utu', was known to the Babylonian's as the god of the su
 Departing from ports across the Mediterranean and the South Americans vessels like the 'San Pablo' sail to new lands bringing with them new the exotic foods and spices. 
 
 ![](http://i.imgur.com/JYRGt0H.jpg)
+
+### _The Lost City of Ketash_
+
+Once the capital of the great Attomonian Empire, Ketash now serves as the final stronghold of the Attomonian people, managing to hold up against the rising tide of enemies which encroach upon its borders.
+
+![](http://i.imgur.com/ogXVncJ.jpg)
