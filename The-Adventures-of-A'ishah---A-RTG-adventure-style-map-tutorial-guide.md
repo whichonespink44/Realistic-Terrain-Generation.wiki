@@ -14,6 +14,8 @@
 
 [Exposition](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Exposition)
 
+[Commands](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Commands)
+
 ### Details:
 Minecraft Version: 1.10.2  
 
