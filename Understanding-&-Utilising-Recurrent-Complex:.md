@@ -1,5 +1,7 @@
 # Part 1- Creating A Structure
            
+[Dependencies & Specifics](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Dependencies-&-Specifics)
+
 To start off we will be adding a simple village to the Savanna biome.
 
 The village we will be using has been made by Gazamo; here is the link to the project page: http://www.planetminecraft.com/project/medieval-town-map-pack/
