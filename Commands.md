@@ -23,3 +23,16 @@ Opens up the structure configuration gui, thereby allowing one to determine the 
 _/#replace reccomplex:generic_space 1 minecraft:stone & #0_
 
 Replaces all stone within the selected area with reccomplex air space blocks.
+
+_/#copy_
+
+Copies all blocks within the selected area.
+
+_/#paste_
+
+Pastes the last previously copied area in relation to the coordinates which the player is standing in.
+
+_/#pastgen_
+
+Pastes the last previously copied area in relation to the coordinates which the player is standing in, but also applies the properties of any relevant blocks (e.g. Natural floor blocks generate a floor according to default values; negative space blocks are ignored, etc.).
+
