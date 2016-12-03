@@ -28,4 +28,6 @@ Departing from ports across the Mediterranean and the South Americans vessels li
 
 Once the capital of the great Attomonian Empire, Ketash now serves as the final stronghold of the Attomonian people, managing to hold up against the rising tide of enemies which encroach upon its borders.
 
+[Image Gallery](http://imgur.com/a/mYioT)
+
 ![](http://i.imgur.com/ogXVncJ.jpg)
