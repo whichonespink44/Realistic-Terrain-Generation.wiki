@@ -4,6 +4,8 @@
 
 [Overview](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Overview:)
 
+[Structure Gallery](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Structure-Gallery)
+
 [Set-Up](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Part-1)
 
 [Part 1 - Biome Configuration](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Biome-Configuration)
