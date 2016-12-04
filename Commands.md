@@ -4,6 +4,10 @@ _/gamerule doFireTick false_
 
 Disables fire spread in the world.
 
+_/weather clear 86400_
+
+Disables the weather for 24hrs (real-time).
+
 _/#replace reccomplex:generic_space 0 air_
 
 Replaces all air spaces within the selected area with negative space blocks.
