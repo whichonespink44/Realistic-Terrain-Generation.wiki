@@ -11,8 +11,7 @@ Recurrent Complex is a versatile mod that can do many things, such as spawn in c
 
 If you want to learn how to use this mod, and to add your own features to minecraft, then read on...
 
-Part 1- [Creating A Structure](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Understanding-&-Utilising-Recurrent-Complex:)
-
+Part 1- [Creating A Structure]
 
 
 
