@@ -1,5 +1,4 @@
-# The Adventures of A'ishah
-
+# The Adventures of Sinbad
 ## Contents
 
 [Overview](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Overview:)
