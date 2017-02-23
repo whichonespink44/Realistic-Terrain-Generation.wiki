@@ -1,4 +1,7 @@
 # The Adventures of Sinbad
+
+![](http://i.imgur.com/ZbzQEKB.jpg)
+
 ## Contents
 
 [Overview](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Overview:)
