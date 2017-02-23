@@ -24,6 +24,10 @@ _/#export_
 
 Opens up the structure configuration gui, thereby allowing one to determine the spawning capabilities of the structure selected.
 
+_/#export GenericTree_
+
+Opens up the structure configuration gui for vanilla decoration, thereby allowing one to determine the spawning capabilities of the decoration structure selected.
+
 _/#replace reccomplex:generic_space 1 minecraft:stone & #0_
 
 Replaces all stone within the selected area with reccomplex air space blocks.
