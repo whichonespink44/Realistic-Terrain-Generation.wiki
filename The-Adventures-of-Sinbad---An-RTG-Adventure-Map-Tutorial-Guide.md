@@ -1,5 +1,3 @@
-# The Adventures of Sinbad
-
 ![](http://i.imgur.com/ZbzQEKB.jpg)
 
 ## Contents
