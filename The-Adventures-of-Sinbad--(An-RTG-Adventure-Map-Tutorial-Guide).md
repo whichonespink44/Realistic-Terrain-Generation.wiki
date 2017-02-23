@@ -4,7 +4,7 @@
 
 [Overview](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Overview:)
 
-[Gallery](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Structure-Gallery)
+[Gallery](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Gallery)
 
 [Set-Up](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Part-1)
 
