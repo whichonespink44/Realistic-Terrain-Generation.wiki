@@ -14,4 +14,3 @@
 * **[License](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/License)**
 * **[Development Builds](http://travis.teamrtg.org/)**
 * **[Code Documentation](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Code-Documentation)**
-* **[The Adventures of Sinbad - Adventure Map Tutorial Guide](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/The-Adventures-of-Sinbad---An-RTG-Adventure-Map-Tutorial-Guide)**
