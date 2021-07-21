@@ -6,6 +6,6 @@ To make it easier for everyone to get up and running with RTG & BiomeTweaker, we
 
 (Note: Many mods, including but not limited to: Ars Magica 2, BuildCraft, ChromatiCraft, Enhanced Biomes, EBXL, and Thaumcraft do NOT require BiomeTweaker, but we have included working tweaks for those mods should you still want to use it.)
 
-##### RTG + Vanilla-only:     [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12.2-master/etc/biometweaker/RTG/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12.2-master/etc/biometweaker/RTG/RTG.cfg)
+##### RTG + Vanilla-only:     [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12-master/etc/biometweaker/RTG/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12-master/etc/biometweaker/RTG/RTG.cfg)
 
-##### RTG + Biomes O' Plenty: [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12.2-master/etc/biometweaker/BiomesOPlenty/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12.2-master/etc/biometweaker/BiomesOPlenty/RTG.cfg)
+##### RTG + Biomes O' Plenty: [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12-master/etc/biometweaker/BiomesOPlenty/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12-master/etc/biometweaker/BiomesOPlenty/RTG.cfg)
