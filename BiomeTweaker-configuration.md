@@ -6,36 +6,6 @@ To make it easier for everyone to get up and running with RTG & BiomeTweaker, we
 
 (Note: Many mods, including but not limited to: Ars Magica 2, BuildCraft, ChromatiCraft, Enhanced Biomes, EBXL, and Thaumcraft do NOT require BiomeTweaker, but we have included working tweaks for those mods should you still want to use it.)
 
-##### RTG + Vanilla-only:     [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.10.2-dev/etc/biometweaker/RTG/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.10.2-dev/etc/biometweaker/RTG/RTG.cfg)
+##### RTG + Vanilla-only:     [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12.2-master/etc/biometweaker/RTG/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12.2-master/etc/biometweaker/RTG/RTG.cfg)
 
-##### RTG + AbyssalCraft:     [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.10.2-dev/etc/biometweaker/AbyssalCraft/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.10.2-dev/etc/biometweaker/AbyssalCraft/RTG.cfg)
-
-##### RTG + Biomes O' Plenty: [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.10.2-dev/etc/biometweaker/BiomesOPlenty/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.10.2-dev/etc/biometweaker/BiomesOPlenty/RTG.cfg)
-
-##### RTG + BuildCraft:       [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.8.9-master/etc/biometweaker/BuildCraft/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.8.9-master/etc/biometweaker/BuildCraft/RTG.cfg)
-
-##### RTG + Thaumcraft:       [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.8.9-master/etc/biometweaker/Thaumcraft/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.8.9-master/etc/biometweaker/Thaumcraft/RTG.cfg)
-
-##### RTG + Ars Magica 2:     [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/ArsMagica2/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/ArsMagica2/RTG.cfg)
-
-##### RTG + ATG:              [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/ATG/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/ATG/RTG.cfg)
-
-##### RTG + ChromatiCraft:    [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/ChromatiCraft/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/ChromatiCraft/RTG.cfg)
-
-##### RTG + EBXL:             [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/EBXL/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/EBXL/RTG.cfg)
-
-##### RTG + Enhanced Biomes:  [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/EnhancedBiomes/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/EnhancedBiomes/RTG.cfg)
-
-##### RTG + Highlands:        [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/Highlands/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/Highlands/RTG.cfg)
-
-##### RTG + ForgottenNature:  [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/ForgottenNature/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/ForgottenNature/RTG.cfg)
-
-##### RTG + GrowthCraft:      [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/GrowthCraft/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/GrowthCraft/RTG.cfg)
-
-##### RTG + LotsOMobs:        [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/LotsOMobs/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/LotsOMobs/RTG.cfg)
-
-##### RTG + RidiculousWorld:  [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/RidiculousWorld/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/RidiculousWorld/RTG.cfg)
-
-##### RTG + TofuCraft:        [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/TofuCraft/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/TofuCraft/RTG.cfg)
-
-##### RTG + Vampirism:        [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/Vampirism/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.7.10-master/etc/biometweaker/Vampirism/RTG.cfg)
+##### RTG + Biomes O' Plenty: [BiomeTweaker.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12.2-master/etc/biometweaker/BiomesOPlenty/BiomeTweaker.cfg) | [RTG.cfg](https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.12.2-master/etc/biometweaker/BiomesOPlenty/RTG.cfg)
