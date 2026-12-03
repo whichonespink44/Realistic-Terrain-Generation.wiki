@@ -1,3 +1,11 @@
-When you launch Minecraft after installing RTG for the first time, a folder called "RTG":https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.11.2-master/etc/config/RTG gets created in your config folder. The RTG folder contains the main configuration file "rtg.cfg":https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/1.11.2-master/etc/config/RTG/rtg.cfg and another folder called "biomes":https://github.com/Team-RTG/Realistic-Terrain-Generation/tree/1.11.2-dev/etc/config/RTG/biomes which contains separate config files for each of the biome-adding mods that RTG supports (as well as a config file for vanilla biomes).
+h1. This page has moved
 
-Inside RTG's config files, you'll find options for tweaking various aspects of your Minecraft world: biomes, caves, dungeons, mineshafts, strongholds, villages, and more. Each option contains a brief description about what the setting does, but if you're still not sure about a particular setting, feel free to post your questions in the thread.
+RTG's documentation is now organised by Minecraft version. Choose your version for downloads, installation, configuration and help.
+
+* "Minecraft 26.2 (alpha)":https://github.com/whichonespink44/Realistic-Terrain-Generation/wiki/Minecraft-26.2
+* "Minecraft 1.12.2":https://github.com/whichonespink44/Realistic-Terrain-Generation/wiki/Minecraft-1.12.2
+* "Minecraft 1.10.2":https://github.com/whichonespink44/Realistic-Terrain-Generation/wiki/Minecraft-1.10.2
+* "Minecraft 1.8.9":https://github.com/whichonespink44/Realistic-Terrain-Generation/wiki/Minecraft-1.8.9
+* "Minecraft 1.7.10":https://github.com/whichonespink44/Realistic-Terrain-Generation/wiki/Minecraft-1.7.10
+
+Or visit the "wiki homepage":https://github.com/whichonespink44/Realistic-Terrain-Generation/wiki/Home.

@@ -1,16 +1,18 @@
-* **[Home](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki)**
-* **[Overview](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Overview)**
-* **[Downloads](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Downloads)**
-* **[Screenshots](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Screenshots)**
-* **[Videos](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Videos)**
-* **[Biome Support](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Biome-Support)**
-* **[Mod Compatibility](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Mod-Compatibility)**
-* **[Known Issues](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Known-Issues)**
-* **[Installation](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Installation)**
-* **[Configuration](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Configuration)**
-* **[FAQ](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/FAQ)**
-* **[Mod Pack Policy](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Mod-Pack-Policy)**
-* **[Changelog](https://github.com/Team-RTG/Realistic-Terrain-Generation/releases)**
-* **[License](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/License)**
-* **[Development Builds](http://travis.teamrtg.org/)**
-* **[Code Documentation](https://github.com/Team-RTG/Realistic-Terrain-Generation/wiki/Code-Documentation)**
+**[Home](Home)**
+
+### Modern RTG
+
+- [Minecraft 26.2 (alpha)](Minecraft-26.2)
+
+### Legacy RTG
+
+- [Minecraft 1.12.2](Minecraft-1.12.2)
+- [Minecraft 1.10.2](Minecraft-1.10.2)
+- [Minecraft 1.8.9](Minecraft-1.8.9)
+- [Minecraft 1.7.10](Minecraft-1.7.10)
+
+### Help and Project Links
+
+- [GitHub Issues](https://github.com/whichonespink44/Realistic-Terrain-Generation/issues)
+- [Discord](https://discord.gg/rVAhxRxtB2)
+- [RTG on GitHub](https://github.com/whichonespink44/Realistic-Terrain-Generation)

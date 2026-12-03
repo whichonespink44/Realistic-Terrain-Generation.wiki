@@ -1,3 +1,11 @@
-RTG is licensed under the GNU General Public License (version 3):
+# This page has moved
 
-https://github.com/Team-RTG/Realistic-Terrain-Generation/blob/master/LICENSE.txt
+RTG's documentation is now organised by Minecraft version. Choose your version for downloads, installation, configuration and help.
+
+- [Minecraft 26.2 (alpha)](Minecraft-26.2)
+- [Minecraft 1.12.2](Minecraft-1.12.2)
+- [Minecraft 1.10.2](Minecraft-1.10.2)
+- [Minecraft 1.8.9](Minecraft-1.8.9)
+- [Minecraft 1.7.10](Minecraft-1.7.10)
+
+Or visit the [wiki homepage](Home).

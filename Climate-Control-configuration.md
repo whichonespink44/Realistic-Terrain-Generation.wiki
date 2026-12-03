@@ -1,3 +1,11 @@
-When you launch Minecraft after installing Climate Control (CC) for the first time, the main configuration file (climatecontrol.cfg) gets created in your config folder, along with a folder called 'ClimateControl' which contains some additional config files. If you installed a supported biome-adding mod, there will also be a config file in the 'ClimateControl' folder that is specific to that mod.
+# This page has moved
 
-CC's default settings should be fine for most users. However, if you're not sure about a particular option, feel free to post your questions in the thread.
+RTG's documentation is now organised by Minecraft version. Choose your version for downloads, installation, configuration and help.
+
+- [Minecraft 26.2 (alpha)](Minecraft-26.2)
+- [Minecraft 1.12.2](Minecraft-1.12.2)
+- [Minecraft 1.10.2](Minecraft-1.10.2)
+- [Minecraft 1.8.9](Minecraft-1.8.9)
+- [Minecraft 1.7.10](Minecraft-1.7.10)
+
+Or visit the [wiki homepage](Home).
