@@ -4,7 +4,9 @@ Ready to try modern RTG? This guide covers installing it, choosing your world se
 
 **RTG 8.x** is the modern official RTG release line, developed by WhichOnesPink for **Minecraft 26.2**, with **Fabric, NeoForge and Forge** support. It gives the Overworld more varied landscapes using existing biomes and blocks. It doesn't add new blocks, items, mobs or biomes, and its world preset retains normal Nether and End generation.
 
-This page covers **RTG 8.0.0-alpha.2** for Minecraft 26.2. RTG is currently in **alpha**. Terrain, biome placement, surfaces, decorations and settings are still being refined. Use new worlds for testing and keep backups of anything you want to keep. Generation can change between builds.
+This page covers **RTG 8.0.0-alpha.3** for Minecraft 26.2. RTG is currently in **alpha**. Terrain, biome placement, surfaces, decorations and settings are still being refined.
+
+**Use fresh, disposable worlds only. Do not use this release for a world you intend to keep.** World-generation consistency and compatibility with future alpha versions are not guaranteed.
 
 ## Contents
 
@@ -40,7 +42,7 @@ Use **Minecraft 26.2** and **Java 25**. Choose one loader:
 | NeoForge | NeoForge 26.2.0.90 or newer, and PinkLib for Minecraft 26.2 and NeoForge. |
 | Forge | Forge 26.2-65.1.3 or newer, and PinkLib for Minecraft 26.2 and Forge. |
 
-Use **PinkLib 0.3.2 for Minecraft 26.2** with RTG 8.0.0-alpha.2. Fabric API is needed only on Fabric. Do not mix loader builds or install multiple RTG JARs in one instance.
+Use **PinkLib 0.3.2 for Minecraft 26.2** with RTG 8.0.0-alpha.3. Fabric API is needed only on Fabric. Do not mix loader builds or install multiple RTG JARs in one instance.
 
 ## Installation
 
@@ -50,10 +52,10 @@ Use **PinkLib 0.3.2 for Minecraft 26.2** with RTG 8.0.0-alpha.2. Fabric API is n
 2. Close Minecraft.
 3. Put the matching RTG and PinkLib JARs in the instance's `mods` folder.
 4. On Fabric, also install Fabric API for Minecraft 26.2.
-5. Launch Minecraft and create a **new world**.
+5. Launch Minecraft and create a **new, disposable world**.
 6. Select **RTG** in the **World Type** selector.
 7. Open **World Settings** if you want to adjust the generation preset or world layout.
-8. Create the world and explore before spending time building in it.
+8. Create the world and explore. Treat any builds as disposable during alpha.
 
 No Workbench installation or extra world-generation pack is needed to play with RTG's supplied preset. Installing RTG does not convert an existing world.
 
@@ -69,8 +71,8 @@ No Workbench installation or extra world-generation pack is needed to play with 
 
 4. Set `level-name` to an unused world directory name, such as `rtg-setup`. Start the server once to generate RTG's configuration files, then stop it cleanly. This first start may also generate a world in that directory.
 5. If you want to change the generation defaults, edit `config/rtg/worldgen.json5` while the server is stopped.
-6. Before creating the world you intend to keep, change `level-name` to another unused directory name, such as `rtg-world`. This ensures the world is created with your chosen defaults instead of reusing the first-start world.
-7. Start the server and check the terrain and settings before inviting players or building.
+6. Before creating your disposable test world, change `level-name` to another unused directory name, such as `rtg-test`. This ensures the world is created with your chosen defaults instead of reusing the first-start world.
+7. Start the server and check the terrain and settings. Any multiplayer testing or builds should use this disposable world; do not start a long-term server world during alpha.
 
 The first-start world can stay in its separate directory until you are happy with the final setup. Do not reuse an existing world directory expecting new defaults to replace that world's saved settings.
 
@@ -150,13 +152,15 @@ Biome support does not automatically guarantee that every structure, decoration 
 
 ## Updating Existing Worlds
 
-**Back up your worlds and configuration before updating an alpha build.** Read the release notes for any migration requirements, and use a new world when testing changed generation.
+**Use fresh, disposable worlds only. Do not use this release for a world you intend to keep.** World-generation consistency and compatibility with future alpha versions are not guaranteed.
+
+Read the release notes before updating. Keep backups of test worlds and configuration if you need them for investigating issues; backups do not make alpha worlds suitable for long-term play.
 
 1. Close Minecraft or stop the server.
 2. Back up the world and its RTG settings, plus `config/rtg/`.
 3. Replace the RTG JAR with the matching loader build. Do not leave an older copy installed alongside it.
 4. Update required dependencies if the release calls for it.
-5. Test the new build in a new world before opening a world you want to keep.
+5. Create a fresh, disposable world to test the new build. Do not load a world you intend to keep.
 
 Existing chunks are not regenerated by an update. New generation can meet older terrain at visible boundaries. Explicit configuration choices can survive upgrades, so an existing installation may differ from a fresh installation's defaults.
 

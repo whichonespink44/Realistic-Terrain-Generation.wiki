@@ -12,7 +12,9 @@ Whether you're trying the new RTG or returning to an older favourite, start with
 
 **RTG 8.x for Minecraft 26.2** is the modern official RTG release line, developed by WhichOnesPink, with support for Fabric, NeoForge and Forge.
 
-It is currently in **alpha**. Terrain, surfaces, decorations and settings are still being refined, and world generation may change between builds. Use new worlds for testing and keep backups of anything you want to keep.
+The current release is **RTG 8.0.0-alpha.3**. Terrain, surfaces, decorations and settings are still being refined.
+
+**Use fresh, disposable worlds only. Do not use this release for a world you intend to keep.** World-generation consistency and compatibility with future alpha versions are not guaranteed.
 
 - [Minecraft 26.2 guide](Minecraft-26.2)
 - [RTG on GitHub](https://github.com/whichonespink44/Realistic-Terrain-Generation)
